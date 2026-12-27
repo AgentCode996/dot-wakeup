@@ -1,0 +1,8 @@
+t uì ch ū @退出
+x iǎo ài t uì ch ū @小爱退出
+x iǎo ài g uà d uàn @小爱挂断
+x iǎo ài t óng x ué t uì ch ū @小爱同学退出
+x iǎo ài t óng x ué g uà d uàn @小爱同学挂断
+j ié sh ù t ōng h uà @结束通话
+t uì ch ū l iáo t iān @退出聊天
+h uī f ù d ài j ī @恢复待机

@@ -1,0 +1,15 @@
+{
+  "model_dir": "vosk-model-small-cn-0.22",
+  "dot_url": "https://chatgpt.com/dots",
+  "window_title_contains": "ChatGPT",
+  "start_button": "",
+  "end_button": "",
+  "min_confidence": 0.8,
+  "microphone_device": null,
+  "start_button_parent": "",
+  "end_button_parent": "",
+  "desktop_app_id": "",
+  "window_title_exact": false,
+  "dot_chat_name": "dot",
+  "dot_chat_parent": "聊天历史记录"
+}

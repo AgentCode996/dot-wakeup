@@ -1,0 +1,27 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+# Generated installers and builds
+/dist*/
+/.full-build/
+/.gui-build/
+/.installer-smoketest/
+*.exe
+# Downloaded speech models and archives
+/sherpa-onnx-*/
+/vosk-model-*/
+*.zip
+*.tar.download
+# Local settings and previous source backups
+*.bak
+*.before-*
+*.pre-autostart
+*.log
+.env
+config.local.json
+
+# Local user-specific configuration; never commit.
+/config.json
+/config.local.json
+*.local.json
