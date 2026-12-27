@@ -25,8 +25,8 @@
 
 界面右上角「主题」提供跟随系统、浅色和深色。选择后立即生效并保存个人偏好，无需重启或修改 Windows 设置。
 点击「关于」查看当前版本与历史更新记录，点击「帮助」阅读本手册（离线可用）。也可在关于窗口打开当前发行版和 GitHub 历史版本页面。
-仓库地址：https://github.com/AgentCode996/dot-wakeup-public
-发行版：https://github.com/AgentCode996/dot-wakeup-public/releases
+仓库地址：https://github.com/AgentCode996/dot-wakeup
+发行版：https://github.com/AgentCode996/dot-wakeup/releases
 
 ## 5. 常见问题
 - 唤醒词识别不到：先检查 Windows 麦克风输入设备和音量，再尝试降低阈值或更换引擎。

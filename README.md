@@ -7,7 +7,7 @@
 - 公开版不包含语音模型或第三方运行库二进制，仅提供源码和本地构建脚本；从各自官方渠道下载依赖，并遵守原许可。详见 THIRD_PARTY.md。
 - 先将 config.example.json 复制为 config.json（该文件由 Git 忽略），依据本机语言和聊天客户端设置按钮定位。需要时使用 list-buttons.bat 查询按钮名。请勿提交个人 config.json。
 - 公开源码版默认使用新仓库的发行页，不读取私有 GitHub 凭据。当前这个公开源码快照不发布打包好的第三方模型安装包。
-- 商用申请：通过 [GitHub 项目 Issue](https://github.com/AgentCode996/dot-wakeup-public/issues) 联系作者，约定私下沟通，请勿在公开帖子发送隐私信息。
+- 商用申请：通过 [GitHub 项目 Issue](https://github.com/AgentCode996/dot-wakeup/issues) 联系作者，约定私下沟通，请勿在公开帖子发送隐私信息。
 
 ---
 
@@ -16,7 +16,7 @@
 Windows 本地中文语音唤醒小工具；通过已登录的 ChatGPT 桌面应用发起 Dot 通话。
 
 ## 下载与使用
-在 [GitHub 发行版](https://github.com/AgentCode996/dot-wakeup-public/releases) 选择最新正式版本的轻量或完整离线安装包。安装后从桌面或开始菜单打开。
+在 [GitHub 发行版](https://github.com/AgentCode996/dot-wakeup/releases) 选择最新正式版本的轻量或完整离线安装包。安装后从桌面或开始菜单打开。
 
 - [使用手册与帮助](USER_GUIDE.md)
 - [历史版本和更新记录](CHANGELOG.md)

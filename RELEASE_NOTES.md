@@ -10,4 +10,4 @@
 - 用户可以在主界面主动检查更新，确认下载及校验后再安装。
 - 轻量安装包和完整离线安装包均由 GitHub Actions 构建、自检和生成 SHA-256。
 - 已有安装请选择原有目录升级，个人设置不变。私有仓库需已有 GitHub 授权。
-- 使用帮助：[使用手册](https://github.com/AgentCode996/dot-wakeup-public/blob/main/USER_GUIDE.md)；历史版本：[CHANGELOG](https://github.com/AgentCode996/dot-wakeup-public/blob/main/CHANGELOG.md)。
+- 使用帮助：[使用手册](https://github.com/AgentCode996/dot-wakeup/blob/main/USER_GUIDE.md)；历史版本：[CHANGELOG](https://github.com/AgentCode996/dot-wakeup/blob/main/CHANGELOG.md)。

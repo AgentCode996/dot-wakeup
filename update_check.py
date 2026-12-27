@@ -9,7 +9,7 @@ import subprocess
 from urllib.parse import urlsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 
-REPO = "AgentCode996/dot-wakeup-public"
+REPO = "AgentCode996/dot-wakeup"
 GIT_URL = "https://github.com/" + REPO + ".git"
 RELEASES_URL = "https://github.com/" + REPO + "/releases"
 API = "https://api.github.com/repos/" + REPO
